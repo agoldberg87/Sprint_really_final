@@ -1,0 +1,24 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest cache
+.pytest_cache/
+
+# VS Code settings
+.vscode/
+
+# Allure test results
+allure_results/
+allure-report/
+
+# Virtual environment
+venv/
+env/
+
+# get-pip script
+get-pip.py
+
+# Test runner script
+run_tests.sh
